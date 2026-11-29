@@ -1,0 +1,8 @@
+{
+  "name": "Fluix Launcher",
+  "description": "Dynamic monochrome Android launcher with fluid animations, customizable color wheel accents, gesture controls, private folder, and live settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
